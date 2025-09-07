@@ -1,0 +1,11 @@
+version: v2
+plugins:
+  - remote: buf.build/bufbuild/es:v1.10.0
+    out: packages/shared/generated
+    opt: 
+      - target=ts
+  - remote: buf.build/connectrpc/es:v1.1.4
+    out: packages/shared/generated
+    opt: 
+      - target=ts
+      - import_extension=none

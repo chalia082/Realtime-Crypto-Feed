@@ -1,0 +1,47 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo 'Tests coming soon...'",
+    "test:services": "tsx src/services/test-price-and-ticker-services.ts",
+    "test:streaming": "tsx src/services/test-streaming.ts",
+    "test:e2e": "playwright test",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0",
+  "dependencies": {
+    "@bufbuild/protobuf": "^1.10.1",
+    "@connectrpc/connect": "^1.6.1",
+    "@connectrpc/connect-fastify": "^1.6.1",
+    "@connectrpc/connect-node": "^1.6.1",
+    "@fastify/cors": "^8.5.0",
+    "dotenv": "^17.2.1",
+    "fastify": "^4.29.1",
+    "google-protobuf": "^4.0.0",
+    "playwright": "^1.55.0",
+    "typescript": "^5.9.2",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@bufbuild/buf": "1.57.0",
+    "@bufbuild/protoc-gen-es": "^2.7.0",
+    "@connectrpc/protoc-gen-connect-es": "^1.6.0",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "@types/ws": "^8.18.1",
+    "@typescript-eslint/eslint-plugin": "^8.41.0",
+    "@typescript-eslint/parser": "^8.41.0",
+    "eslint": "^9.34.0",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.5"
+  }
+}

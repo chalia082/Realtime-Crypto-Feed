@@ -1,0 +1,20 @@
+{
+  "name": "crypto-price-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "./run.sh",
+    "build": "pnpm run --recursive build",
+    "generate": "buf generate",
+    "lint": "buf lint",
+    "format": "buf format -w"
+  },
+  "devDependencies": {
+    "@bufbuild/buf": "^1.57.0",
+    "@connectrpc/protoc-gen-connect-es": "^1.6.0"
+  },
+  "dependencies": {
+    "@connectrpc/connect": "^2.1.0",
+    "@connectrpc/connect-node": "^2.1.0"
+  }
+}

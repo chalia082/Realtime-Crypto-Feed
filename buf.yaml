@@ -1,0 +1,11 @@
+version: v2
+modules:
+  - path: packages/shared/proto
+lint:
+  use:
+    - STANDARD
+  except:
+    - UNARY_RPC 
+breaking:
+  use:
+    - FILE

@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+pnpm-lock.yaml
+pnpm-workspace.yaml
+
+# Build outputs
+dist/
+build/
+.next/
+
+.vscode
+
+# dotenv environment variables file
+.env
+
+
+# Next.js build output
+.next
+
+# Gatsby files
+.cache/
+
+
+# Temporary folders
+tmp/
+temp/
+
+logs
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/

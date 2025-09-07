@@ -1,0 +1,9 @@
+generated/*
+!generated/.gitkeep
+
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/

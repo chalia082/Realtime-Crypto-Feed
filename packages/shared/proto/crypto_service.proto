@@ -1,0 +1,34 @@
+syntax = "proto3";
+
+package crypto.v1;
+
+service CryptoPriceService {
+  // ticker added to start receiving price updates
+  rpc AddTicker(AddTickerRequest) returns (AddTickerResponse);
+
+  // ticker removed to stop receiving price updates
+  rpc RemoveTicker(RemoveTickerRequest) returns (RemoveTickerResponse);
+
+  // real-time price updates for all active tickers
+  rpc StreamPrices(StreamPricesRequest) returns (stream PriceUpdate);
+
+  // list of active tickers
+  rpc GetActiveTickers(GetActiveTickersRequest) returns (GetActiveTickersResponse); 
+}
+
+message AddTickerRequest { string ticker = 1; }
+
+message AddTickerResponse { bool success = 1; string message = 2; string ticker = 3; }
+
+message RemoveTickerRequest { string ticker = 1; }
+
+message RemoveTickerResponse { bool success = 1; string message = 2; string ticker = 3; }
+
+message PriceUpdate { string ticker = 1; string price = 2; int64 timestamp = 3; string exchange = 4; string source = 5; }
+
+// Empty request - no parameters needed to fetch active tickers
+message GetActiveTickersRequest {}
+
+message GetActiveTickersResponse { repeated string tickers = 1; int32 count = 2; }
+
+message StreamPricesRequest { repeated string tickers = 1; }
